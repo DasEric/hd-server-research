@@ -1,0 +1,65 @@
+# This is a DOCUMENTATION-ONLY repository.
+# Nothing binary, no game content, no dumps, no tools should ever be committed.
+# These rules are a safety net against accidental adds.
+
+# Game binaries / packages
+*.apk
+*.xapk
+*.apks
+*.ipa
+*.so
+*.dylib
+*.dll
+*.dex
+*.odex
+*.vdex
+*.art
+
+# Mach-O / ELF / raw dumps / memory images
+*.bin
+*.dump
+*.img
+*.macho
+*.o
+*.a
+
+# Archives that might carry extracted content
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.xz
+*.gz
+*.jar
+
+# Decompiled / disassembled output
+smali/
+smali_classes*/
+*.smali
+*.decompile
+*.disasm
+*.asm.txt
+
+# Keys / secrets / local config
+*.keystore
+*.jks
+*.pem
+*.key
+server-key*
+config.local*
+.env
+
+# Tooling / scratch
+tools/
+bin/
+venv/
+__pycache__/
+*.pyc
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
